@@ -1,0 +1,11 @@
+
+How to Find the Best Position
+
+Play around with the background-position values (X% Y%) until the flames sit right where you want them:
+• Move Up/Down (Second Number): Since fire usually looks best when the bright base of the flames sits at the bottom of the letters, try increasing the second number (e.g., 50% 70%, 50% 85%, or center bottom).
+
+• Move Left/Right (First Number): Change the first number from 50% to 20% or 80% to shift the image horizontally across the word.
+
+• Zoom In/Out: If the image feels too zoomed in or doesn't cover the text well, change background-size: cover; to a specific percentage like background-size: 120%; to fine-tune the scale.
+
+(Tip: You can right-click your <h1> in your browser, click Inspect, click on the background-position value, and use your keyboard's Up and Down arrow keys to shift the image pixel-by-pixel in real time.)
